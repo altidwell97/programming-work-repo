@@ -1,0 +1,11 @@
+*.o
+*.out
+a.out
+
+*.log
+
+*.swp
+*~
+*.bak
+.DS_Store
+
